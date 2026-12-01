@@ -1,0 +1,182 @@
+/* style.css — Tampilan halaman Deteksi Email Phishing */
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --text: #1d2330;
+  --muted: #5b6476;
+  --border: #dde1e8;
+  --primary: #2453c7;
+  --primary-hover: #1b419f;
+  --rendah: #1f8a4c;
+  --rendah-bg: #e5f5eb;
+  --sedang: #b26a00;
+  --sedang-bg: #fff3dc;
+  --tinggi: #c2272d;
+  --tinggi-bg: #fde8e8;
+  --mark: #fff0a6;
+  --mark-ignored: #dfe6f3;
+  --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12151b;
+    --surface: #1b2029;
+    --text: #e6e9ef;
+    --muted: #9aa3b4;
+    --border: #2d3441;
+    --primary: #5b8cff;
+    --primary-hover: #7ba2ff;
+    --rendah: #4fcc84;
+    --rendah-bg: #173323;
+    --sedang: #f0ad3c;
+    --sedang-bg: #3a2a10;
+    --tinggi: #ff6b70;
+    --tinggi-bg: #3d1a1c;
+    --mark: #5c4f12;
+    --mark-ignored: #2a3448;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.55;
+}
+
+.container { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+
+.site-header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 20px 0 16px; }
+.site-header h1 { margin: 0; font-size: 1.5rem; }
+.subtitle { margin: 4px 0 0; color: var(--muted); }
+
+main { padding-top: 20px; padding-bottom: 32px; }
+
+.notice {
+  background: var(--sedang-bg);
+  border-left: 4px solid var(--sedang);
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.layout { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  min-width: 0;
+}
+.panel h2 { margin: 0 0 12px; font-size: 1.15rem; }
+.panel h3 { margin: 20px 0 8px; font-size: 1rem; }
+
+.samples { margin-bottom: 10px; }
+.samples-label { display: block; font-size: .9rem; color: var(--muted); margin-bottom: 6px; }
+.sample-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.btn {
+  font: inherit;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn:hover { border-color: var(--primary); }
+.btn:focus-visible, textarea:focus-visible, input:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.btn-small { padding: 4px 10px; font-size: .85rem; }
+.btn-primary { background: var(--primary); border-color: var(--primary); color: #fff; font-weight: 600; }
+.btn-primary:hover { background: var(--primary-hover); }
+
+textarea {
+  width: 100%;
+  font: .92rem/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  resize: vertical;
+}
+
+.toggle { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0; font-size: .9rem; color: var(--muted); }
+.toggle input { margin-top: 4px; }
+
+.actions { display: flex; gap: 8px; }
+
+.result-empty { color: var(--muted); padding: 24px 0; }
+
+.verdict { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.badge {
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 2px solid currentColor;
+  white-space: nowrap;
+}
+.level-rendah { color: var(--rendah); background: var(--rendah-bg); }
+.level-sedang { color: var(--sedang); background: var(--sedang-bg); }
+.level-tinggi { color: var(--tinggi); background: var(--tinggi-bg); }
+
+.score { flex: 1; min-width: 200px; }
+.meter { position: relative; height: 12px; border-radius: 6px; background: var(--bg); border: 1px solid var(--border); overflow: hidden; margin: 4px 0; }
+.meter-fill { height: 100%; width: 0; transition: width .35s ease; }
+.meter-fill.level-rendah { background: var(--rendah); }
+.meter-fill.level-sedang { background: var(--sedang); }
+.meter-fill.level-tinggi { background: var(--tinggi); }
+.tick { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--border); }
+.tick-30 { left: 30%; }
+.tick-60 { left: 60%; }
+.meter-legend { display: flex; justify-content: space-between; font-size: .78rem; color: var(--muted); }
+
+.summary { margin: 12px 0 0; }
+
+.findings { padding-left: 20px; margin: 0; }
+.findings li { margin-bottom: 12px; }
+.finding-head { display: flex; justify-content: space-between; gap: 8px; font-weight: 600; }
+.points { white-space: nowrap; color: var(--tinggi); }
+.finding-why { margin: 2px 0 4px; color: var(--muted); font-size: .9rem; }
+.evidence { margin: 0; padding-left: 18px; font-size: .88rem; overflow-wrap: anywhere; }
+.findings .evidence li { margin-bottom: 2px; }
+.no-findings { color: var(--muted); }
+
+.ignored { padding-left: 20px; margin: 0; font-size: .9rem; color: var(--muted); }
+
+.highlighted {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: .88rem/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  margin: 0;
+  max-height: 360px;
+  overflow: auto;
+}
+mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1px; }
+mark.ignored-mark { background: var(--mark-ignored); text-decoration: line-through; }
+
+.rules { margin-top: 20px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; }
+
+.pill { display: inline-block; padding: 0 8px; border-radius: 999px; font-weight: 600; font-size: .85rem; }
+.pill-rendah { color: var(--rendah); background: var(--rendah-bg); }
+.pill-sedang { color: var(--sedang); background: var(--sedang-bg); }
+.pill-tinggi { color: var(--tinggi); background: var(--tinggi-bg); }
+
+.site-footer { color: var(--muted); font-size: .85rem; padding: 16px 0 28px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
