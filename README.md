@@ -8,15 +8,6 @@ Pengguna menempelkan teks email contoh ke halaman web. Program lalu memeriksa ci
 
 ---
 
-## Anggota Kelompok
-
-| Nama | NIM | Kontribusi |
-|------|-----|------------|
-| _(isi)_ | _(isi)_ | _(isi)_ |
-| _(isi)_ | _(isi)_ | _(isi)_ |
-| _(isi)_ | _(isi)_ | _(isi)_ |
-
----
 
 ## Cara Menjalankan
 
@@ -121,7 +112,3 @@ Skenario dan hasil pengujian lengkap ada di [`docs/skenario-pengujian.md`](docs/
 - Kontrol kalimat larangan bisa disalahgunakan pelaku jika pola larangannya diketahui.
 
 ---
-
-## Penggunaan AI
-
-_(Lengkapi sesuai ketentuan tugas: nama alat, bagian yang dibantu, cara kelompok memeriksa atau mengubah hasilnya, dan link prompt.)_
