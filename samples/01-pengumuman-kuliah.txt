@@ -1,0 +1,12 @@
+Dari: Bagian Akademik <akademik@kampus-contoh.example>
+Subjek: Perubahan Jadwal Kuliah Keamanan Sistem Informasi
+
+Halo mahasiswa kelas KSI,
+
+Kuliah Keamanan Sistem Informasi minggu depan dipindahkan dari hari Rabu ke hari Kamis pukul 09.00 di ruang B-204. Materi pertemuan dapat diunduh melalui e-learning kampus:
+https://elearning.kampus-contoh.example/ksi/materi
+
+Jika ada pertanyaan, silakan hubungi dosen pengampu saat jam konsultasi.
+
+Terima kasih,
+Bagian Akademik Kampus Contoh

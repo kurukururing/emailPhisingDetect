@@ -1,0 +1,12 @@
+Dari: Bank Sejahtera <info@banksejahtera.example>
+Subjek: Tips Aman Bertransaksi Digital
+
+Halo Sdr. Andi Pratama,
+
+Bank Sejahtera tidak pernah meminta PIN, kode OTP, atau kata sandi melalui email, telepon, maupun pesan singkat. Jangan pernah memberikan data tersebut kepada siapa pun, termasuk kepada orang yang mengaku sebagai petugas bank.
+
+Informasi lengkap tentang tips keamanan dapat dibaca di:
+https://www.banksejahtera.example/tips-aman
+
+Salam hangat,
+Bank Sejahtera

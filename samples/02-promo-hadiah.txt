@@ -1,0 +1,14 @@
+Dari: Promo Toko Hemat <promo@tokobelanja-hemat.example>
+Subjek: Selamat! Anda Terpilih Mendapatkan Voucher Belanja
+
+Pelanggan yang terhormat,
+
+Selamat! Anda terpilih sebagai pemenang undian voucher belanja senilai Rp500.000 dalam program ulang tahun Toko Hemat.
+
+Ambil hadiah Anda melalui halaman berikut:
+http://hadiah.tokobelanja-hemat.example/voucher
+
+Program berlaku sampai akhir bulan ini.
+
+Salam,
+Tim Promo Toko Hemat

@@ -1,0 +1,14 @@
+Dari: Tim Keamanan Bank Sejahtera <keamanan@banksejahtera-verifikasi.example>
+Subjek: [PENTING] Akun Anda Akan Diblokir Dalam 24 Jam
+
+Yth. Nasabah,
+
+Kami mendeteksi aktivitas mencurigakan pada akun Anda. Demi keamanan, akun Anda akan diblokir dalam 24 jam apabila Anda tidak segera melakukan verifikasi.
+
+Lakukan verifikasi sekarang juga melalui tautan berikut:
+http://192.0.2.45/banksejahtera/login
+
+Masukkan nomor rekening, PIN ATM, dan kode OTP yang kami kirimkan melalui SMS untuk menyelesaikan proses verifikasi.
+
+Hormat kami,
+Tim Keamanan Bank Sejahtera

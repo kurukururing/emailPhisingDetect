@@ -1,0 +1,9 @@
+Dari: Rekrutmen PT Maju Jaya <hrd.rekrutmen@majujaya-karir.example>
+Subjek: Undangan Wawancara Kerja
+
+Kepada Kandidat,
+
+Berdasarkan lamaran yang Anda kirimkan, Anda lolos ke tahap wawancara. Silakan unduh dan jalankan berkas Formulir_Wawancara.exe pada lampiran, lalu isi formulir tersebut segera hari ini juga agar jadwal wawancara dapat kami atur.
+
+Terima kasih,
+Tim Rekrutmen PT Maju Jaya
